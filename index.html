@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember & Bean | Artisan Coffee House</title>
+  <meta name="description" content="Ember & Bean — a luxury artisan coffee shop serving hand-crafted coffee made from ethically sourced, organic beans." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- STICKY NAVIGATION             -->
+  <!-- ============================= -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <img src="https://icon2.cleanpng.com/ci3/uvn/vzj/vyea3k2vs.webp" alt="Ember & Bean logo" width="50px" height="70px" />
+        <span class="logo-text">Ember &amp; Bean</span>
+      </a>
+
+      <!-- Checkbox hack for a JS-free mobile menu toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span></span></label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-primary nav-cta">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================= -->
+    <!-- HERO SECTION                  -->
+    <!-- ============================= -->
+    <section id="home" class="hero">
+      <img src="images/my logo.png" alt="Steaming cup of artisan coffee on a rustic wooden table" width="1920" height="1080" class="hero-bg" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Small Batch &middot; Ethically Sourced &middot; Since 2020</p>
+        <h1>Crafted Coffee, <br /><span>Poured with Passion</span></h1>
+        <p class="hero-desc">
+          From bean to cup, every pour at Ember &amp; Bean is a small ritual of care —
+          hand-roasted beans, patient baristas, and a warm room to slow down in.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Order Now</a>
+          <a href="#menu" class="btn btn-outline">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- ABOUT US                      -->
+    <!-- ============================= -->
+    <section id="about" class="about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="images/about.png" alt="Barista carefully preparing a pour-over coffee" width="900" height="900" />
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Our Story</p>
+          <h2>A Neighborhood Roastery Built on Craft</h2>
+          <p>
+            Ember &amp; Bean began as a single roaster in the back of a corner bakery.
+            Sixteen years later, we still roast in small batches, cup every lot before
+            it reaches your cup, and treat coffee less like a commodity and more like a craft.
+          </p>
+          <p>
+            Every bean is traceable to the farm it came from, and every drink is finished
+            by hand — never rushed, never automated.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Organic &amp; Ethically Sourced</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">30k+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+          </div>
+
+          <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FEATURED COFFEE MENU          -->
+    <!-- ============================= -->
+    <section id="menu" class="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Menu</p>
+          <h2>Our Signature Coffees</h2>
+          <p class="section-sub">Six classics, made the way they were meant to be — with care, consistency, and quality beans.</p>
+        </div>
+
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <img src="images/tea img (1).jpg" alt="A shot of rich espresso in a small ceramic cup" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Espresso</h3>
+                <span class="price">Rs210</span>
+              </div>
+              <p>A bold, concentrated shot with a thick golden crema and deep cocoa notes.</p>
+              <div class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/img3 (1).jpg" alt="Cappuccino topped with thick, foamy milk" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cappuccino</h3>
+                <span class="price">Rs250</span>
+              </div>
+              <p>Equal parts espresso, steamed milk, and velvety foam for a balanced classic.</p>
+              <div class="rating" aria-label="Rated 4.7 out of 5">★★★★★ <span>4.7</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/img3 (2).jpg" alt="Creamy latte with delicate latte art" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Latte</h3>
+                <span class="price">Rs270</span>
+              </div>
+              <p>Smooth espresso layered with silky steamed milk and a whisper of foam.</p>
+              <div class="rating" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/menu-mocha.png" alt="Mocha coffee drizzled with chocolate sauce" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Mocha</h3>
+                <span class="price">Rs290</span>
+              </div>
+              <p>Rich espresso and steamed milk meet real dark chocolate for a decadent treat.</p>
+              <div class="rating" aria-label="Rated 4.6 out of 5">★★★★★ <span>4.6</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/menu-cold-brew.png" alt="Glass of smooth cold brew coffee over ice" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cold Brew</h3>
+                <span class="price">Rs310</span>
+              </div>
+              <p>Steeped for 18 hours for a naturally sweet, smooth, low-acid finish.</p>
+              <div class="rating" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="images/tea img (2).jpg" alt="Black Americano coffee in a white cup" width="600" height="600" />
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Americano</h3>
+                <span class="price">Rs230</span>
+              </div>
+              <p>Espresso softened with hot water for a lighter body and clean, bright taste.</p>
+              <div class="rating" aria-label="Rated 4.5 out of 5">★★★★★ <span>4.5</span></div>
+              <a href="#" class="btn btn-small">Order Now</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- WHY CHOOSE US                 -->
+    <!-- ============================= -->
+    <section id="why-us" class="why-us">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>What Makes Ember &amp; Bean Different</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌱</div>
+            <h3>Fresh Beans</h3>
+            <p>Roasted in-house every week so what you drink is never more than a few days old.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">☕</div>
+            <h3>Expert Baristas</h3>
+            <p>Our team trains for months to pull the perfect shot, every single time.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">📶</div>
+            <h3>Free WiFi</h3>
+            <p>Fast, reliable internet so you can work, study, or catch up in comfort.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🚴</div>
+            <h3>Fast Delivery</h3>
+            <p>Hot coffee at your door in under 30 minutes, anywhere in the neighborhood.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌿</div>
+            <h3>Organic Coffee</h3>
+            <p>100% certified organic beans, sourced directly from small family farms.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🛋️</div>
+            <h3>Cozy Atmosphere</h3>
+            <p>Warm lighting, soft seating, and a space designed to make you linger.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- GALLERY                       -->
+    <!-- ============================= -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>A Look Inside Our Café</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="images/gallery-1.png" alt="Latte art in a ceramic cup" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-2.png" alt="Bags of freshly roasted coffee beans" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-3.png" alt="Barista pouring milk into an espresso cup" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-4.png" alt="Cozy seating area inside the café" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-5.png" alt="Close-up of a coffee grinder" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-6.png" alt="Pastries displayed on the counter" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/gallery-7.png" alt="Sunlit window seating with coffee cups" width="600" height="600" /></div>
+          <div class="gallery-item"><img src="images/img3 (3).jpg" alt="Espresso machine in action" width="600" height="600" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- TESTIMONIALS                  -->
+    <!-- ============================= -->
+    <section id="testimonials" class="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2>What Our Guests Say</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="rating" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="quote">"The best latte I've had in the city. The atmosphere makes it hard to leave."</p>
+            <div class="testimonial-author">
+              <img src="images/testimonial-1.png" alt="Portrait of customer Amara N." width="60" height="60" />
+              <div>
+                <p class="author-name">Amara N.</p>
+                <p class="author-role">Regular Customer</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="rating" aria-label="Rated 5 out of 5">★★★★★</div>
+            <p class="quote">"You can taste the difference fresh roasting makes. This is my daily stop now."</p>
+            <div class="testimonial-author">
+              <img src="images/testimonial-2.png" alt="Portrait of customer Daniel R." width="60" height="60" />
+              <div>
+                <p class="author-name">Daniel R.</p>
+                <p class="author-role">Local Freelancer</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="rating" aria-label="Rated 4 out of 5">★★★★☆</div>
+            <p class="quote">"Cozy, quiet, and the staff genuinely care about getting your order right."</p>
+            <div class="testimonial-author">
+              <img src="images/testimonial-3.png" alt="Portrait of customer Priya S." width="60" height="60" />
+              <div>
+                <p class="author-name">Priya S.</p>
+                <p class="author-role">Weekend Regular</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- CONTACT                       -->
+    <!-- ============================= -->
+    <section id="contact" class="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Visit or Reach Out</h2>
+
+          <ul class="info-list">
+            <li><strong>Address:</strong> Soomra Rich Mill Shadadkot Ratodero</li>
+            <li><strong>Phone:</strong> <a href="tel:+11234567890">+92347-3833965</a></li>
+            <li><strong>Email:</strong> <a href="mailto:hello@Ember&Bean.com">EmberandBean.com</a></li>
+            <li><strong>Hours:</strong> Mon–Fri: 7am–10pm &nbsp;|&nbsp; Sat–Sun: 8am–9pm</li>
+          </ul>
+
+          <img src="images/map-placeholder.png" alt="Map placeholder showing café location" width="1000" height="600" class="map-placeholder" />
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <h3>Send Us a Message</h3>
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Sarfraz" required />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="safi@example.com" required />
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Reservation Inquiry" />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">Submit Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER                        -->
+  <!-- ============================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <img src="https://icon2.cleanpng.com/ci3/uvn/vzj/vyea3k2vs.webp" alt="Ember & Bean logo" width="50" height="70" />
+          <span class="logo-text">Ember &amp; Bean</span>
+        </a>
+        <p>Small-batch coffee, roasted with care, served with warmth.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-hours">
+        <h3>Opening Hours</h3>
+        <ul>
+          <li>Monday – Friday: 7:00 AM – 10:00 PM</li>
+          <li>Saturday – Sunday: 8:00 AM – 9:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <ul class="social-icons">
+          <li><a href="#" aria-label="Ember & Bean on Instagram">IG</a></li>
+          <li><a href="#" aria-label="Ember & Bean on Facebook">FB</a></li>
+          <li><a href="#" aria-label="Ember & Bean on Twitter / X">X</a></li>
+          <li><a href="#" aria-label="Ember & Bean on Pinterest">PIN</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ember &amp; Bean. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
